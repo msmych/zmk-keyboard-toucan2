@@ -2,13 +2,6 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
 
-// Ported from ZSA Voyager (Oryx "matveyager") QMK config to 36-key Toucan2
-// (Toucan minus top number row and outer columns).
-// Left thumbs: ESC (was C+V combo), LT(4,TAB), LT(2,SPACE).
-// Right thumbs: LT(1,ENTER), LT(3,BSPC), DEL (was M+COMMA combo).
-// Layer 4 is auto-activated while touching the trackpad (is_touching_processor
-// in toucan.dtsi); it carries mouse buttons on the thumbs.
-
 #define BASE 0
 #define NUM  1
 #define NAV  2
@@ -59,8 +52,6 @@
             >;
         };
 
-        // Active while touching the trackpad: thumbs become mouse buttons.
-        // Plain mods on the left home row for mod+click (as on Voyager's mouse layer).
         mou {
             display-name = "MOU";
             bindings = <
